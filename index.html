@@ -3,14 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>홍준기 — 콘텐츠 마케터</title>
+<title>홍준기 — 퍼포먼스 · 콘텐츠 마케터</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Noto+Sans+KR:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
-  :root { --bg: #0e0e0e; --surface: #161616; --border: #333; --text: #ede9e1; --muted: #a8a29a; --accent: #d4c4a6; --accent2: #9cc2ad; --mono: 'DM Mono', 'Noto Sans KR', monospace; --wide: max(3rem, calc((100vw - 1280px) / 2)); }
+  :root { --bg: #0e0e0e; --surface: #161616; --border: #333; --text: #ede9e1; --muted: #a8a29a; --accent: #d4c4a6; --accent2: #9cc2ad; --mono: 'DM Mono', 'Pretendard', monospace; --wide: max(3rem, calc((100vw - 1280px) / 2)); }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; font-size: 17px; }
-  body { background: var(--bg); color: var(--text); font-family: 'Noto Sans KR', sans-serif; font-weight: 400; line-height: 1.75; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+  body { background: var(--bg); color: var(--text); font-family: 'Pretendard', -apple-system, 'Malgun Gothic', sans-serif; font-weight: 400; line-height: 1.75; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
   body::before { content: ''; position: fixed; inset: 0; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E"); pointer-events: none; z-index: 1000; opacity: 0.15; }
   nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 1.4rem var(--wide); border-bottom: 1px solid transparent; transition: border-color 0.3s, background 0.3s; }
   nav.scrolled { border-color: var(--border); background: rgba(14,14,14,0.94); backdrop-filter: blur(12px); }
@@ -59,7 +60,7 @@
   .brand-block:hover { border-color: #4a4a4a; }
   .brand-header { display: flex; align-items: center; justify-content: space-between; padding: 1.8rem 2rem; gap: 1.5rem; }
   .brand-left { display: flex; align-items: baseline; gap: 1.2rem; flex-wrap: wrap; }
-  .brand-name { font-family: 'DM Serif Display', serif; font-size: 1.65rem; letter-spacing: -0.01em; }
+  .brand-name { font-family: 'DM Serif Display', 'Pretendard', serif; font-size: 1.65rem; letter-spacing: -0.01em; }
   .brand-category { font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); padding: 0.3rem 0.7rem; border: 1px solid var(--border); border-radius: 2px; }
   .brand-category.spec { color: var(--accent2); border-color: rgba(156,194,173,0.45); }
   .brand-right { display: flex; align-items: center; gap: 1.5rem; }
@@ -125,6 +126,7 @@
 <nav id="nav">
   <div class="nav-name">홍준기</div>
   <ul class="nav-links">
+    <li><a href="#perf">Performance</a></li>
     <li><a href="#work">Work</a></li>
     <li><a href="#spec">Spec</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -132,9 +134,9 @@
 </nav>
 <section class="hero">
   <div class="hero-bg"></div>
-  <div class="hero-label">콘텐츠 마케터 · 풀프로덕션</div>
+  <div class="hero-label">퍼포먼스 · 콘텐츠 마케터</div>
   <h1 class="hero-title">Hong<br><em>Junki</em></h1>
-  <p class="hero-desc">기획부터 촬영, 직접 출연, 편집, 메타 광고 집행까지 —<br>브랜드의 이야기를 혼자 만들고 직접 세상에 내보냅니다.</p>
+  <p class="hero-desc">소재 기획·제작부터 매체 세팅, 운영, 성과 분석까지 —<br>직접 만들고, 직접 집행하고, 숫자로 확인합니다.</p>
   <div class="hero-tags">
     <span class="tag">기획</span>
     <span class="tag">촬영</span>
@@ -142,6 +144,8 @@
     <span class="tag">영상 편집</span>
     <span class="tag">메타 광고</span>
     <span class="tag">쇼츠 / 릴스</span>
+    <span class="tag">네이버 DA</span>
+    <span class="tag">리드젠</span>
   </div>
   <div class="hero-scroll">Scroll</div>
 </section>
@@ -154,7 +158,7 @@
   <div class="stat-item"><div class="stat-num">1인</div><div class="stat-label">풀프로덕션</div></div>
 </div>
 <div class="campaign-summary">
-  <div class="campaign-summary-title">전체 캠페인 성과 <span>2026.04 — 2026.06</span> · 메타 광고 관리자 실측</div>
+  <div class="campaign-summary-title">콘텐츠 캠페인 성과 (뷰티 5개 브랜드) <span>2026.04 — 2026.06</span> · 메타 광고 관리자 실측</div>
   <div class="campaign-summary-grid">
     <div class="cs-item"><div class="cs-value">437,573</div><div class="cs-label">총 노출수</div></div>
     <div class="cs-item"><div class="cs-value">314,650</div><div class="cs-label">총 도달</div></div>
@@ -191,9 +195,103 @@
     <li>담당 범위는 소재 기획·제작과 집행이었고, 예산 규모와 전환 추적 환경은 결정 권한 밖이었습니다. 통제 가능한 소재 성과 지표(CTR·시청률·랜딩 도달률)를 개선 목표로 삼아 운영했습니다.</li>
   </ul>
 </div>
-<section class="section" id="work">
+<section class="section" id="perf">
   <div class="section-header">
     <span class="section-num">01</span>
+    <h2 class="section-title">Performance <em>Marketing</em></h2>
+    <span class="section-count">2026.10 — 재직 중 · 광고대행사 AE</span>
+  </div>
+  <p class="spec-note">광고대행사에서 매체 계정 세팅, 캠페인 설계, 소재 기획·제작, DB 수집 구조 설계, 성과 분석까지 담당하고 있습니다. 재직 중인 대행사의 광고주 정보 보호를 위해 클라이언트명은 업종으로만 표기했습니다. 집계 기간은 2026.10.13 — 11.23(6주)이며, 직접 세팅·운영한 캠페인만 포함했습니다.</p>
+  <div class="brand-block fade-in">
+    <div class="brand-header">
+      <div class="brand-left"><span class="brand-name">Total</span><span class="brand-category">6주 운영 합계 · 2개 클라이언트</span></div>
+      <div class="brand-right"><span class="brand-count">Meta · Naver · Toss</span></div>
+    </div>
+    <div class="brand-stats">
+      <div class="brand-stat"><div class="brand-stat-value">약 3,360만 원</div><div class="brand-stat-label">운영 광고비</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">654건</div><div class="brand-stat-label">메타 리드</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">3개</div><div class="brand-stat-label">성과 집계 매체</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">26개</div><div class="brand-stat-label">메타 광고세트 세팅</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">6개</div><div class="brand-stat-label">네이버 DA 캠페인 세팅</div></div>
+    </div>
+  </div>
+  <div class="brand-block fade-in">
+    <div class="brand-header">
+      <div class="brand-left"><span class="brand-name">Health Food</span><span class="brand-category">건강식품 · 상담 DB 리드젠</span></div>
+      <div class="brand-right"><span class="brand-count">Meta · Naver DA · Toss</span></div>
+    </div>
+    <div class="brand-stats">
+      <div class="brand-stat"><div class="brand-stat-value">약 3,004만 원</div><div class="brand-stat-label">운영 광고비</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">354건</div><div class="brand-stat-label">메타 리드</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">316건</div><div class="brand-stat-label">인스턴트 양식 리드</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">72,115원</div><div class="brand-stat-label">인스턴트 양식 리드당 비용</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">65,636원</div><div class="brand-stat-label">신규 소구 리드당 비용</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">87,890원</div><div class="brand-stat-label">기존 소구 리드당 비용</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">43,904원</div><div class="brand-stat-label">최고 효율 광고세트 리드당 비용</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">24개</div><div class="brand-stat-label">메타 광고세트</div></div>
+    </div>
+    <div class="brand-insight">
+      <button class="brand-insight-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">운영 내용 보기 <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3.5L5 6.5L8 3.5"/></svg></button>
+      <div class="brand-insight-body">
+        <div class="insight-section"><div class="insight-label">과제</div><p class="insight-text">상담사가 전화로 판매하는 액상차 제품의 상담 DB를 확보하는 광고입니다. 기존 소구(환절기·갱년기)는 4060 타깃에 한정되어 있어, 리드 단가를 낮추면서 타깃을 넓힐 새 소구가 필요했습니다.</p></div>
+        <div class="insight-section"><div class="insight-label">실행</div><ul class="insight-list"><li>신규 소구 '혈액순환'을 기획하고 타깃을 3040 남녀로 확장, 남녀별 소재와 랜딩을 분리</li><li>메타 캠페인 6개·광고세트 24개를 세팅해 소구·타깃·소재 단위로 테스트</li><li>다음 장이 궁금해지는 스토리텔링형 캐러셀(5장 이상)과 영상 소재를 기획·제작</li><li>메타 인스턴트 양식을 구글 시트와 연동해 상담사가 바로 전화할 수 있는 DB 수집 구조 구축</li><li>매체·소구·타게팅·기기 단위 UTM 규칙을 설계해 DB 유입 경로 구분</li><li>네이버 성과형 DA를 밴드 지면 단독으로 시작해 전체 지면으로 확장(캠페인 5개, 노출 약 150만 회)</li><li>토스 애즈를 신규 매체로 테스트(자사 랜딩과 토스 랜딩을 나눈 구조, 소재 8종)</li></ul></div>
+        <div class="insight-section"><div class="insight-label">결과</div><p class="insight-text">신규 소구(혈액순환)는 리드 224건, 리드당 65,636원으로 기존 소구(환절기, 92건·87,890원)보다 약 25% 낮은 단가를 기록했습니다. 가장 효율이 좋았던 광고세트는 리드 45건을 리드당 43,904원에 확보했습니다.</p></div>
+        <div class="insight-section"><div class="insight-label">한계와 다음 과제</div><p class="insight-text">네이버 성과형 DA는 광고비 약 460만 원에 전환 6건으로 메타에 비해 전환 효율이 크게 낮았고, 토스 애즈는 집행 규모(약 27만 원)가 작아 판단할 표본이 부족합니다. 또한 리드 수는 매체 집계(양식 제출) 기준이므로, 실제 상담 연결률과 대조해 소구별 리드 품질을 검증하는 것이 다음 과제입니다.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="brand-block fade-in">
+    <div class="brand-header">
+      <div class="brand-left"><span class="brand-name">Auto Lease</span><span class="brand-category">장기렌트 · 상담 DB 리드젠</span></div>
+      <div class="brand-right"><span class="brand-count">Meta · Naver DA · 브랜드검색</span></div>
+    </div>
+    <div class="brand-stats">
+      <div class="brand-stat"><div class="brand-stat-value">약 355만 원</div><div class="brand-stat-label">운영 광고비</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">300건</div><div class="brand-stat-label">메타 리드</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">8,705원</div><div class="brand-stat-label">메타 리드당 비용</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">19,951원</div><div class="brand-stat-label">기존 광고세트 리드당 비용</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">2.66%</div><div class="brand-stat-label">메타 CTR (신규 광고세트)</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">13건</div><div class="brand-stat-label">네이버 DA 전환</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">72,411원</div><div class="brand-stat-label">네이버 DA 전환당 비용</div></div>
+    </div>
+    <div class="brand-insight">
+      <button class="brand-insight-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">운영 내용 보기 <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3.5L5 6.5L8 3.5"/></svg></button>
+      <div class="brand-insight-body">
+        <div class="insight-section"><div class="insight-label">과제</div><p class="insight-text">메타 리드 캠페인이 단일 차종 소재 하나로만 운영되고 있어, 어떤 차종이 리드를 더 싸게 만드는지 확인할 수 없는 구조였습니다.</p></div>
+        <div class="insight-section"><div class="insight-label">실행</div><ul class="insight-list"><li>메타에 차종별 소재 광고세트를 신규 세팅(차종 10종 + 영상 소재)</li><li>네이버 성과형 DA 캠페인 세팅: 차종 11개 × PC/MOB 광고그룹 22개, 전환 수 최대화 입찰, 성별·연령·지역 타게팅</li><li>네이버 브랜드검색 광고 신규 세팅 및 집행</li></ul></div>
+        <div class="insight-section"><div class="insight-label">결과</div><p class="insight-text">신규 광고세트는 광고비 약 261만 원으로 리드 300건을 리드당 8,705원에 확보했습니다. 같은 기간 기존 광고세트(19,951원)보다 약 56% 낮은 단가입니다. 차종별 테스트에서 한 소재가 리드 282건(리드당 8,394원)을 만들어, 예산을 집중할 소재를 찾았습니다.</p></div>
+        <div class="insight-section"><div class="insight-label">한계와 다음 과제</div><p class="insight-text">두 광고세트는 차종과 시작 시점이 달라 단가 차이를 소재 효과만으로 단정할 수 없습니다. 네이버 DA는 전환이 모바일 광고그룹 한 곳에 집중되고 나머지 그룹은 게재가 거의 되지 않아, 광고그룹 구조를 다시 잡는 것이 다음 과제입니다.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="brand-block fade-in">
+    <div class="brand-header">
+      <div class="brand-left"><span class="brand-name">Clinic</span><span class="brand-category">한의원 · 바이럴 · 검색 노출</span></div>
+      <div class="brand-right"><span class="brand-count">Influencer · Place</span></div>
+    </div>
+    <div class="brand-stats">
+      <div class="brand-stat"><div class="brand-stat-value">9개 지점</div><div class="brand-stat-label">인플루언서 섭외 지역</div></div>
+      <div class="brand-stat"><div class="brand-stat-value">매일</div><div class="brand-stat-label">순위·노출 데일리 보고</div></div>
+    </div>
+    <div class="brand-insight">
+      <button class="brand-insight-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">운영 내용 보기 <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3.5L5 6.5L8 3.5"/></svg></button>
+      <div class="brand-insight-body">
+        <div class="insight-section"><div class="insight-label">실행</div><ul class="insight-list"><li>지점별 인플루언서 리스트업, 섭외 기준 수립(직접 촬영·더빙 릴스 여부, 경쟁 제품 공구 여부, 광고 결), DM 섭외와 일정 조율</li><li>플레이스 순위, 지점·시장 키워드 노출, 커뮤니티 채널 현황을 리포트 시트로 확인해 데일리 보고</li></ul></div>
+      </div>
+    </div>
+  </div>
+  <div class="brand-block fade-in">
+    <div class="brand-insight" style="border-top:none">
+      <button class="brand-insight-toggle" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">산출 기준 보기 <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3.5L5 6.5L8 3.5"/></svg></button>
+      <div class="brand-insight-body">
+        <div class="insight-section"><ul class="insight-list"><li>모든 수치는 메타 광고 관리자, 네이버 광고, 토스 애즈 리포트의 원자료(지출·노출·클릭·결과)이며, 리드당 비용·CTR 등 비율 지표는 합계 ÷ 합계로 다시 계산해 리포트 값과 일치함을 확인했습니다.</li><li>리드와 전환은 매체 집계 기준입니다. 통화까지 연결된 실제 상담 건수와는 다릅니다.</li><li>입사 전부터 운영되던 광고세트의 성과는 합계에서 제외하고, 비교 기준으로만 표기했습니다.</li><li>토스 애즈 광고비는 VAT 제외 금액입니다.</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="work">
+  <div class="section-header">
+    <span class="section-num">02</span>
     <h2 class="section-title">Selected <em>Work</em></h2>
     <span class="section-count">96 contents · 5 brands</span>
   </div>
@@ -343,7 +441,7 @@
 </section>
 <section class="section" id="spec">
   <div class="section-header">
-    <span class="section-num">02</span>
+    <span class="section-num">03</span>
     <h2 class="section-title">Spec <em>Work</em></h2>
     <span class="section-count">자체 기획 · 제작</span>
   </div>
